@@ -1,0 +1,6 @@
+.git
+.github
+*.test.ts
+*.spec.ts
+node_modules
+.DS_Store

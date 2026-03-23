@@ -1,0 +1,94 @@
+{
+  "name": "pi-superintel",
+  "version": "2.0.0",
+  "description": "Autonomous self-extending universal agent for Pi — handles ANY task across coding, infrastructure, cybersecurity, cloud, API integration, browser automation, enterprise apps, ML/AI, and 80+ capability domains",
+  "main": "index.ts",
+  "type": "module",
+  "keywords": [
+    "pi-extension",
+    "pi-package",
+    "autonomous-agent",
+    "self-extending",
+    "universal-agent",
+    "orchestration",
+    "api-integration",
+    "graphql",
+    "rest-api",
+    "browser-automation",
+    "playwright",
+    "agent-browser",
+    "enterprise",
+    "cybersecurity",
+    "infrastructure",
+    "aws",
+    "kubernetes",
+    "pi"
+  ],
+  "author": {
+    "name": "Oluwole Ojo",
+    "email": "oluwole@hyperspace.ng",
+    "url": "https://reactorpro.ng"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DrOlu/pi-superintel.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DrOlu/pi-superintel/issues"
+  },
+  "homepage": "https://github.com/DrOlu/pi-superintel#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "pi": {
+    "minVersion": "0.50.0",
+    "extensions": [
+      "./index.ts"
+    ],
+    "tools": [
+      "superintel_analyze",
+      "superintel_plan",
+      "superintel_execute",
+      "superintel_acquire_capability",
+      "superintel_research",
+      "superintel_create_skill",
+      "superintel_install_extension",
+      "superintel_status",
+      "superintel_diagnose",
+      "superintel_call_api",
+      "superintel_automate_browser"
+    ],
+    "commands": [
+      "si-analyze",
+      "si-plan",
+      "si-execute",
+      "si-acquire",
+      "si-status",
+      "si-capabilities",
+      "si-research",
+      "si-autopilot",
+      "si-diagnose",
+      "si-call-api",
+      "si-browse"
+    ],
+    "dependencies": [
+      "rlm_query",
+      "cm_workflow_create",
+      "cm_agent_spawn",
+      "exa_search"
+    ]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "index.ts",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ]
+}
