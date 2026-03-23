@@ -1,0 +1,67 @@
+{
+  "name": "pi-superintel",
+  "version": "2.1.0",
+  "description": "Autonomous Self-Extending Universal Agent for Pi - ANY task across coding, infrastructure, cybersecurity, cloud, API integration, browser automation, enterprise apps, and more",
+  "main": "index.ts",
+  "type": "module",
+  "keywords": [
+    "pi-extension",
+    "autonomous-agent",
+    "self-extending",
+    "universal-agent",
+    "orchestration",
+    "api-integration",
+    "browser-automation",
+    "pi"
+  ],
+  "author": "Oluwole Ojo",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "pi": {
+    "minVersion": "0.50.0",
+    "extensions": [
+      "./index.ts"
+    ],
+    "tools": [
+      "superintel_analyze",
+      "superintel_plan",
+      "superintel_execute",
+      "superintel_acquire_capability",
+      "superintel_research",
+      "superintel_create_skill",
+      "superintel_install_extension",
+      "superintel_status",
+      "superintel_diagnose",
+      "superintel_call_api",
+      "superintel_automate_browser"
+    ],
+    "commands": [
+      "si-analyze",
+      "si-plan",
+      "si-execute",
+      "si-acquire",
+      "si-status",
+      "si-capabilities",
+      "si-research",
+      "si-autopilot",
+      "si-diagnose",
+      "si-call-api",
+      "si-browse"
+    ],
+    "dependencies": [
+      "rlm_query",
+      "cm_workflow_create",
+      "cm_agent_spawn",
+      "exa_search"
+    ]
+  },
+  "dependencies": {
+    "@mariozechner/pi-coding-agent": "*"
+  },
+  "files": [
+    "index.ts",
+    "README.md"
+  ]
+}
